@@ -106,8 +106,8 @@ PRESETS: dict[str, CampaignPreset] = {
         chars_per_speech_clip=0,
         video_clips=0,
         guide_urls=(
-            "https://unlimitgen.com/blog/neyroseti-dlya-kartochek-wb-ozon",
-            "https://unlimitgen.com/blog/infografika-dlya-kartochki-tovara-5-slaydov",
+            "https://unlimitgen.com/docs/api/images",
+            "https://unlimitgen.com/docs/api/chat",
         ),
     ),
     "reels-campaign": CampaignPreset(
@@ -121,8 +121,8 @@ PRESETS: dict[str, CampaignPreset] = {
         chars_per_speech_clip=900,
         video_clips=15,
         guide_urls=(
-            "https://unlimitgen.com/blog/ai-ozvuchka-dlya-reels-shorts-i-reklamy",
-            "https://unlimitgen.com/blog/ai-video-dlya-smm-i-reklamy",
+            "https://unlimitgen.com/docs/api/speech",
+            "https://unlimitgen.com/docs/api/video",
         ),
     ),
     "smm-monthly-pack": CampaignPreset(
@@ -136,9 +136,9 @@ PRESETS: dict[str, CampaignPreset] = {
         chars_per_speech_clip=1200,
         video_clips=20,
         guide_urls=(
-            "https://unlimitgen.com/blog/kontent-na-mesyac-za-2-chasa-v-nedelyu",
-            "https://unlimitgen.com/blog/ai-kreativy-dlya-targeta-i-reklamy",
-            "https://unlimitgen.com/blog/kontent-plan-i-avtomatizaciya-smm-cherez-mcp",
+            "https://unlimitgen.com/docs/api/images",
+            "https://unlimitgen.com/docs/api/speech",
+            "https://unlimitgen.com/docs/mcp",
         ),
     ),
 }
