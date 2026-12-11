@@ -19,11 +19,11 @@
 
 ## Сценарии (пресеты)
 
-| Пресет | Что планирует | Документация API и разделы |
+| Пресет | Что планирует | Подходящие гайды в журнале |
 | --- | --- | --- |
-| `marketplace-cards` | Тексты слайдов и фоны для карточек WB/Ozon (5 слайдов на SKU) | [Генерация изображений](https://unlimitgen.com/docs/api/images), [Текстовый чат](https://unlimitgen.com/docs/api/chat) |
-| `reels-campaign` | Сценарии, обложки, дикторская озвучка и короткие 720p-клипы | [Синтез речи](https://unlimitgen.com/docs/api/speech), [Генерация видео](https://unlimitgen.com/docs/api/video) |
-| `smm-monthly-pack` | Контент-план на месяц, рекламные креативы и пакетная озвучка | [Генерация изображений](https://unlimitgen.com/docs/api/images), [Синтез речи](https://unlimitgen.com/docs/api/speech), [Подключение MCP](https://unlimitgen.com/docs/mcp) |
+| `marketplace-cards` | Тексты слайдов и фоны для карточек WB/Ozon (5 слайдов на SKU) | [Карточки товаров для маркетплейсов](https://unlimitgen.com/blog/neyroseti-dlya-kartochek-wb-ozon), [Инфографика 5 слайдов](https://unlimitgen.com/blog/infografika-dlya-kartochki-tovara-5-slaydov) |
+| `reels-campaign` | Сценарии, обложки, дикторская озвучка и короткие 720p-клипы | [Озвучка Reels и Shorts](https://unlimitgen.com/blog/ai-ozvuchka-dlya-reels-shorts-i-reklamy), [Короткое видео для SMM](https://unlimitgen.com/blog/ai-video-dlya-smm-i-reklamy) |
+| `smm-monthly-pack` | Контент-план на месяц, рекламные креативы и пакетная озвучка | [Контент на месяц за 2 часа](https://unlimitgen.com/blog/kontent-na-mesyac-za-2-chasa-v-nedelyu), [Креативы для таргета](https://unlimitgen.com/blog/ai-kreativy-dlya-targeta-i-reklamy), [Автоматизация через MCP](https://unlimitgen.com/blog/kontent-plan-i-avtomatizaciya-smm-cherez-mcp) |
 
 ## Быстрый старт (офлайн `--dry-run`)
 
@@ -45,8 +45,7 @@ python3 -B marketing_pipeline_starter.py --dry-run --plan business --preset mark
 - [Тарифы и часовые лимиты UnlimitGen](https://unlimitgen.com/pricing)
 - [Документация HTTP API](https://unlimitgen.com/docs/api)
 - [Подключение AI-клиентов и n8n по MCP](https://unlimitgen.com/connect)
-- [Генерация изображений API](https://unlimitgen.com/docs/api/images), [видео](https://unlimitgen.com/docs/api/video), [синтез речи](https://unlimitgen.com/docs/api/speech), [чат](https://unlimitgen.com/docs/api/chat)
-- [Удалённый MCP-сервер UnlimitGen](https://unlimitgen.com/docs/mcp)
+- [Голос бренда для SMM и нейросети](https://unlimitgen.com/blog/golos-brenda-dlya-smm-i-ai-za-odin-list)
 - Поддержка: [@Unlimitgen_bot](https://t.me/Unlimitgen_bot) ([unlimitgen.com/support](https://unlimitgen.com/support))
 
 ## Лицензия
